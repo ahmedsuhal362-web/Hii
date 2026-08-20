@@ -1,0 +1,6 @@
+{
+  "name": "MY Money",
+  "description": "Bengali Personal Finance & Ledger Mobile App for tracking Income, Expenses, Receivables, and Payables (পাওনা ও দেনা).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
